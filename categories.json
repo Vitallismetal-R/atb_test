@@ -1,0 +1,926 @@
+[
+  {
+    "title": "Економія",
+    "href": "https://www.atbmarket.com/catalog/economy"
+  },
+  {
+    "title": "Новинки",
+    "href": "https://www.atbmarket.com/catalog/novetly"
+  },
+  {
+    "title": "Акція 7 днів",
+    "href": "https://www.atbmarket.com/catalog/388-aktsiya-7-dniv"
+  },
+  {
+    "title": "Автоаксесуари",
+    "href": "https://www.atbmarket.com/catalog/456-avtoaksesuari"
+  },
+  {
+    "title": "Будівництво, ремонт, інструменти",
+    "href": "https://www.atbmarket.com/catalog/429-budivnitstvo-remont-instrumenti"
+  },
+  {
+    "title": "Галантерея",
+    "href": "https://www.atbmarket.com/catalog/467-galantereya"
+  },
+  {
+    "title": "Господарські товари",
+    "href": "https://www.atbmarket.com/catalog/412-gospodars-ki-tovari"
+  },
+  {
+    "title": "Декор і інтер'єр",
+    "href": "https://www.atbmarket.com/catalog/460-dekor-i-inter-er"
+  },
+  {
+    "title": "Дитячі іграшки",
+    "href": "https://www.atbmarket.com/catalog/424-dityachi-igrashki"
+  },
+  {
+    "title": "Кемпинг",
+    "href": "https://www.atbmarket.com/catalog/495-kemping"
+  },
+  {
+    "title": "Книжки",
+    "href": "https://www.atbmarket.com/catalog/411-knizhki"
+  },
+  {
+    "title": "Краса і здоров'я",
+    "href": "https://www.atbmarket.com/catalog/443-krasa-i-zdorov-ya"
+  },
+  {
+    "title": "Меблі",
+    "href": "https://www.atbmarket.com/catalog/405-mebli"
+  },
+  {
+    "title": "Мультимедіа і аксесуари",
+    "href": "https://www.atbmarket.com/catalog/485-mul-timedia-i-aksesuari"
+  },
+  {
+    "title": "Одяг, взуття та аксесуари",
+    "href": "https://www.atbmarket.com/catalog/417-odyag-vzuttya-ta-aksesuari"
+  },
+  {
+    "title": "Освітлення",
+    "href": "https://www.atbmarket.com/catalog/459-osvitlennya"
+  },
+  {
+    "title": "Побутова техніка",
+    "href": "https://www.atbmarket.com/catalog/438-pobutova-tekhnika"
+  },
+  {
+    "title": "Побутова хімія",
+    "href": "https://www.atbmarket.com/catalog/469-pobutova-khimiya"
+  },
+  {
+    "title": "Посуд і аксесуари для кухні",
+    "href": "https://www.atbmarket.com/catalog/410-posud-i-aksesuari-dlya-kukhni"
+  },
+  {
+    "title": "Сад та город",
+    "href": "https://www.atbmarket.com/catalog/400-sad-ta-gorod"
+  },
+  {
+    "title": "Текстиль для дому",
+    "href": "https://www.atbmarket.com/catalog/448-tekstil-dlya-domu"
+  },
+  {
+    "title": "Хоббі та спорт",
+    "href": "https://www.atbmarket.com/catalog/488-khobbi-ta-sport"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/388-aktsiya-7-dniv"
+  },
+  {
+    "title": "Овочі та фрукти",
+    "href": "https://www.atbmarket.com/catalog/287-ovochi-ta-frukti"
+  },
+  {
+    "title": "Горіхи, сухофрукти",
+    "href": "https://www.atbmarket.com/catalog/446-gorikhi-sukhofrukti"
+  },
+  {
+    "title": "Гриби",
+    "href": "https://www.atbmarket.com/catalog/298-gribi"
+  },
+  {
+    "title": "Зелень",
+    "href": "https://www.atbmarket.com/catalog/390-zelen"
+  },
+  {
+    "title": "Овочі",
+    "href": "https://www.atbmarket.com/catalog/289-ovochi"
+  },
+  {
+    "title": "Соління, салати",
+    "href": "https://www.atbmarket.com/catalog/468-solinnya-salati"
+  },
+  {
+    "title": "Фрукти, ягоди",
+    "href": "https://www.atbmarket.com/catalog/288-frukti-yagodi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/287-ovochi-ta-frukti"
+  },
+  {
+    "title": "Бакалія",
+    "href": "https://www.atbmarket.com/catalog/285-bakaliya"
+  },
+  {
+    "title": "Борошно",
+    "href": "https://www.atbmarket.com/catalog/341-boroshno"
+  },
+  {
+    "title": "Бутербродні масла, закуски, пасти",
+    "href": "https://www.atbmarket.com/catalog/444-buterbrodni-masla-zakuski-pasti"
+  },
+  {
+    "title": "Джем, паста, мед",
+    "href": "https://www.atbmarket.com/catalog/dzem-pasta-med"
+  },
+  {
+    "title": "Діабетична та дієтична продукція",
+    "href": "https://www.atbmarket.com/catalog/371-diabetichna-ta-dietichna-produktsiya"
+  },
+  {
+    "title": "Їжа швидкого приготування",
+    "href": "https://www.atbmarket.com/catalog/iza-svidkogo-prigotuvanna"
+  },
+  {
+    "title": "Крупи",
+    "href": "https://www.atbmarket.com/catalog/395-krupi"
+  },
+  {
+    "title": "М'ясні та рибні консерви",
+    "href": "https://www.atbmarket.com/catalog/masni-ta-ribni-konservi"
+  },
+  {
+    "title": "Майонез",
+    "href": "https://www.atbmarket.com/catalog/431-mayonez"
+  },
+  {
+    "title": "Макаронні вироби",
+    "href": "https://www.atbmarket.com/catalog/348-makaronni-virobi"
+  },
+  {
+    "title": "Овочева та фруктова консервація",
+    "href": "https://www.atbmarket.com/catalog/ovoceva-ta-fruktova-konservacia"
+  },
+  {
+    "title": "Олія та Оцет",
+    "href": "https://www.atbmarket.com/catalog/olia-ta-ocet"
+  },
+  {
+    "title": "Приправи та маринади",
+    "href": "https://www.atbmarket.com/catalog/305-pripravi-ta-marinadi"
+  },
+  {
+    "title": "Соуси, кетчупи",
+    "href": "https://www.atbmarket.com/catalog/365-sousi-ketchupi"
+  },
+  {
+    "title": "Сухі сніданки",
+    "href": "https://www.atbmarket.com/catalog/378-sukhi-snidanki"
+  },
+  {
+    "title": "Товари для випічки",
+    "href": "https://www.atbmarket.com/catalog/306-tovari-dlya-vipichki"
+  },
+  {
+    "title": "Цукор",
+    "href": "https://www.atbmarket.com/catalog/312-tsukor"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/285-bakaliya"
+  },
+  {
+    "title": "Молочні продукти та яйця",
+    "href": "https://www.atbmarket.com/catalog/molocni-produkti-ta-ajca"
+  },
+  {
+    "title": "Вершки",
+    "href": "https://www.atbmarket.com/catalog/399-vershki"
+  },
+  {
+    "title": "Дитяча молочна продукція",
+    "href": "https://www.atbmarket.com/catalog/422-dityacha-molochna-produktsiya"
+  },
+  {
+    "title": "Згущене молоко",
+    "href": "https://www.atbmarket.com/catalog/zgusene-moloko"
+  },
+  {
+    "title": "Йогурти",
+    "href": "https://www.atbmarket.com/catalog/349-yogurti"
+  },
+  {
+    "title": "Кисломолочні напої",
+    "href": "https://www.atbmarket.com/catalog/316-kislomolochni-napoi"
+  },
+  {
+    "title": "Масло і маргарин",
+    "href": "https://www.atbmarket.com/catalog/414-maslo-i-margarin"
+  },
+  {
+    "title": "Молоко",
+    "href": "https://www.atbmarket.com/catalog/398-moloko"
+  },
+  {
+    "title": "Молочні десерти",
+    "href": "https://www.atbmarket.com/catalog/382-molochni-deserti"
+  },
+  {
+    "title": "Сир кисломолочний",
+    "href": "https://www.atbmarket.com/catalog/379-sir-kislomolochniy"
+  },
+  {
+    "title": "Сирки глазуровані",
+    "href": "https://www.atbmarket.com/catalog/317-sirki-glazurovani"
+  },
+  {
+    "title": "Сирки дитячі",
+    "href": "https://www.atbmarket.com/catalog/380-sirki-dityachi"
+  },
+  {
+    "title": "Сметана",
+    "href": "https://www.atbmarket.com/catalog/329-smetana"
+  },
+  {
+    "title": "Яйця курячі/перепелині",
+    "href": "https://www.atbmarket.com/catalog/381-yaytsya-kuryachi-perepelini"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/molocni-produkti-ta-ajca"
+  },
+  {
+    "title": "Алкоголь",
+    "href": "https://www.atbmarket.com/catalog/292-alkogol-i-tyutyun"
+  },
+  {
+    "title": "Вермут",
+    "href": "https://www.atbmarket.com/catalog/vermut"
+  },
+  {
+    "title": "Вино",
+    "href": "https://www.atbmarket.com/catalog/320-vino"
+  },
+  {
+    "title": "Горілка",
+    "href": "https://www.atbmarket.com/catalog/296-gorilka"
+  },
+  {
+    "title": "Ігристе вино",
+    "href": "https://www.atbmarket.com/catalog/igriste-vino"
+  },
+  {
+    "title": "Інший алкоголь",
+    "href": "https://www.atbmarket.com/catalog/336-inshiy-alkogol"
+  },
+  {
+    "title": "Коньяк",
+    "href": "https://www.atbmarket.com/catalog/350-kon-yak"
+  },
+  {
+    "title": "Лікери, настоянки, бальзами",
+    "href": "https://www.atbmarket.com/catalog/337-likeri-nastoyanki-bal-zami"
+  },
+  {
+    "title": "Пиво",
+    "href": "https://www.atbmarket.com/catalog/310-pivo"
+  },
+  {
+    "title": "Слабоалкогольні напої",
+    "href": "https://www.atbmarket.com/catalog/slaboalkogolni-napoi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/292-alkogol-i-tyutyun"
+  },
+  {
+    "title": "Напої безалкогольні",
+    "href": "https://www.atbmarket.com/catalog/294-napoi-bezalkogol-ni"
+  },
+  {
+    "title": "Енергетичні",
+    "href": "https://www.atbmarket.com/catalog/364-yenergetichni"
+  },
+  {
+    "title": "Квас",
+    "href": "https://www.atbmarket.com/catalog/kvas"
+  },
+  {
+    "title": "Мінеральна і питна вода",
+    "href": "https://www.atbmarket.com/catalog/mineralna-i-pitna-voda"
+  },
+  {
+    "title": "Напої",
+    "href": "https://www.atbmarket.com/catalog/307-napoi"
+  },
+  {
+    "title": "Соки",
+    "href": "https://www.atbmarket.com/catalog/soki"
+  },
+  {
+    "title": "Соки, нектари",
+    "href": "https://www.atbmarket.com/catalog/324-soki-nektari"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/294-napoi-bezalkogol-ni"
+  },
+  {
+    "title": "Сири",
+    "href": "https://www.atbmarket.com/catalog/siri"
+  },
+  {
+    "title": "Сири м'які",
+    "href": "https://www.atbmarket.com/catalog/402-siri-m-yaki"
+  },
+  {
+    "title": "Сири плавлені",
+    "href": "https://www.atbmarket.com/catalog/439-siri-plavleni"
+  },
+  {
+    "title": "Сири тверді",
+    "href": "https://www.atbmarket.com/catalog/433-siri-tverdi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/siri"
+  },
+  {
+    "title": "М'ясо",
+    "href": "https://www.atbmarket.com/catalog/maso"
+  },
+  {
+    "title": "М'ясні напівфабрикати",
+    "href": "https://www.atbmarket.com/catalog/421-m-yasni-napivfabrikati"
+  },
+  {
+    "title": "М'ясо охолоджене",
+    "href": "https://www.atbmarket.com/catalog/344-m-yaso-okholodzhene"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/maso"
+  },
+  {
+    "title": "Кондитерські вироби",
+    "href": "https://www.atbmarket.com/catalog/299-konditers-ki-virobi"
+  },
+  {
+    "title": "Батончики",
+    "href": "https://www.atbmarket.com/catalog/327-batonchiki"
+  },
+  {
+    "title": "Бісквіти та десерти",
+    "href": "https://www.atbmarket.com/catalog/biskviti-ta-deserti"
+  },
+  {
+    "title": "Вафлі",
+    "href": "https://www.atbmarket.com/catalog/338-vafli"
+  },
+  {
+    "title": "Драже",
+    "href": "https://www.atbmarket.com/catalog/490-drazhe"
+  },
+  {
+    "title": "Жувальні гумки",
+    "href": "https://www.atbmarket.com/catalog/301-zhuval-ni-gumki"
+  },
+  {
+    "title": "Крекери",
+    "href": "https://www.atbmarket.com/catalog/409-krekeri"
+  },
+  {
+    "title": "Круасани та зефір",
+    "href": "https://www.atbmarket.com/catalog/kruasani-ta-zefir"
+  },
+  {
+    "title": "Пасти шоколадно-горіхові",
+    "href": "https://www.atbmarket.com/catalog/pasti-sokoladno-gorihovi"
+  },
+  {
+    "title": "Печиво",
+    "href": "https://www.atbmarket.com/catalog/342-pechivo"
+  },
+  {
+    "title": "Печиво, пряники",
+    "href": "https://www.atbmarket.com/catalog/pecivo-praniki"
+  },
+  {
+    "title": "Східні солодощі",
+    "href": "https://www.atbmarket.com/catalog/300-skhidni-solodoshchi"
+  },
+  {
+    "title": "Торти і тістечка",
+    "href": "https://www.atbmarket.com/catalog/351-torti-i-tistechka"
+  },
+  {
+    "title": "Цукерки",
+    "href": "https://www.atbmarket.com/catalog/321-tsukerki"
+  },
+  {
+    "title": "Шоколад",
+    "href": "https://www.atbmarket.com/catalog/303-shokolad"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/299-konditers-ki-virobi"
+  },
+  {
+    "title": "Риба і морепродукти",
+    "href": "https://www.atbmarket.com/catalog/353-riba-i-moreprodukti"
+  },
+  {
+    "title": "Ікра та рибна паста",
+    "href": "https://www.atbmarket.com/catalog/ikra-ta-ribna-pasta"
+  },
+  {
+    "title": "Крабові палички",
+    "href": "https://www.atbmarket.com/catalog/406-krabovi-palichki"
+  },
+  {
+    "title": "Морепродукти",
+    "href": "https://www.atbmarket.com/catalog/moreprodukti"
+  },
+  {
+    "title": "Пресерви",
+    "href": "https://www.atbmarket.com/catalog/440-preservi"
+  },
+  {
+    "title": "Риба",
+    "href": "https://www.atbmarket.com/catalog/riba"
+  },
+  {
+    "title": "Рибна нарізка",
+    "href": "https://www.atbmarket.com/catalog/441-ribna-narizka"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/353-riba-i-moreprodukti"
+  },
+  {
+    "title": "Хлібобулочні вироби",
+    "href": "https://www.atbmarket.com/catalog/325-khlibobulochni-virobi"
+  },
+  {
+    "title": "Батон",
+    "href": "https://www.atbmarket.com/catalog/333-baton"
+  },
+  {
+    "title": "Булочні, листкові вироби",
+    "href": "https://www.atbmarket.com/catalog/326-bulochni-listkovi-virobi"
+  },
+  {
+    "title": "Гаряча випічка",
+    "href": "https://www.atbmarket.com/catalog/482-garyacha-vipichka"
+  },
+  {
+    "title": "Лаваш",
+    "href": "https://www.atbmarket.com/catalog/397-lavash"
+  },
+  {
+    "title": "Сушка та сухарі",
+    "href": "https://www.atbmarket.com/catalog/suska-ta-suhari"
+  },
+  {
+    "title": "Хліб",
+    "href": "https://www.atbmarket.com/catalog/331-khlib"
+  },
+  {
+    "title": "Хлібці",
+    "href": "https://www.atbmarket.com/catalog/347-khlibtsi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/325-khlibobulochni-virobi"
+  },
+  {
+    "title": "Заморожені продукти",
+    "href": "https://www.atbmarket.com/catalog/322-zamorozheni-produkti"
+  },
+  {
+    "title": "Вареники, Пельмені, Млинці",
+    "href": "https://www.atbmarket.com/catalog/356-vareniki-pel-meni-mlintsi"
+  },
+  {
+    "title": "Морозиво",
+    "href": "https://www.atbmarket.com/catalog/334-morozivo"
+  },
+  {
+    "title": "Напівфабрикати",
+    "href": "https://www.atbmarket.com/catalog/457-napivfabrikati"
+  },
+  {
+    "title": "Овочі та фрукти свіжозаморожені",
+    "href": "https://www.atbmarket.com/catalog/452-ovochi-ta-frukti-svizhozamorozheni"
+  },
+  {
+    "title": "Тісто, Випічка, Піца",
+    "href": "https://www.atbmarket.com/catalog/430-tisto-vipichka-pitsa"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/322-zamorozheni-produkti"
+  },
+  {
+    "title": "Кава, чай",
+    "href": "https://www.atbmarket.com/catalog/kava-caj"
+  },
+  {
+    "title": "Кава, какао",
+    "href": "https://www.atbmarket.com/catalog/286-kava-kakao"
+  },
+  {
+    "title": "Чай",
+    "href": "https://www.atbmarket.com/catalog/318-chay"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/kava-caj"
+  },
+  {
+    "title": "Чіпси, снеки",
+    "href": "https://www.atbmarket.com/catalog/cipsi-sneki"
+  },
+  {
+    "title": "Снеки",
+    "href": "https://www.atbmarket.com/catalog/sneki"
+  },
+  {
+    "title": "Чипси",
+    "href": "https://www.atbmarket.com/catalog/cipsi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/cipsi-sneki"
+  },
+  {
+    "title": "Ковбаса і м'ясні делікатеси",
+    "href": "https://www.atbmarket.com/catalog/360-kovbasa-i-m-yasni-delikatesi"
+  },
+  {
+    "title": "Інші м'ясні вироби",
+    "href": "https://www.atbmarket.com/catalog/408-inshi-m-yasni-virobi"
+  },
+  {
+    "title": "Ковбаса",
+    "href": "https://www.atbmarket.com/catalog/kovbasa"
+  },
+  {
+    "title": "Нарізки та делікатеси",
+    "href": "https://www.atbmarket.com/catalog/narizki-ta-delikatesi"
+  },
+  {
+    "title": "Сосиски, сардельки",
+    "href": "https://www.atbmarket.com/catalog/377-sosiski-sardel-ki"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/360-kovbasa-i-m-yasni-delikatesi"
+  },
+  {
+    "title": "Дитяче харчування",
+    "href": "https://www.atbmarket.com/catalog/339-dityache-kharchuvannya"
+  },
+  {
+    "title": "Вода",
+    "href": "https://www.atbmarket.com/catalog/367-voda"
+  },
+  {
+    "title": "Дитяче печиво",
+    "href": "https://www.atbmarket.com/catalog/418-dityache-pechivo"
+  },
+  {
+    "title": "Каши",
+    "href": "https://www.atbmarket.com/catalog/386-kashi"
+  },
+  {
+    "title": "Молочні суміші",
+    "href": "https://www.atbmarket.com/catalog/366-molochni-sumishi"
+  },
+  {
+    "title": "Пюре",
+    "href": "https://www.atbmarket.com/catalog/340-pyure"
+  },
+  {
+    "title": "Соки, чай",
+    "href": "https://www.atbmarket.com/catalog/368-soki-chay"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/339-dityache-kharchuvannya"
+  },
+  {
+    "title": "Японська кухня",
+    "href": "https://www.atbmarket.com/catalog/415-yapons-ka-kukhnya"
+  },
+  {
+    "title": "Васабі, Імбир, Оцет",
+    "href": "https://www.atbmarket.com/catalog/416-vasabi-imbir-otset"
+  },
+  {
+    "title": "Норі і Паніровка",
+    "href": "https://www.atbmarket.com/catalog/464-nori-i-panirovka"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/415-yapons-ka-kukhnya"
+  },
+  {
+    "title": "Кулінарія",
+    "href": "https://www.atbmarket.com/catalog/502-kulinariya"
+  },
+  {
+    "title": "Бутерброди, бургери",
+    "href": "https://www.atbmarket.com/catalog/503-buterbrodi-burgeri"
+  },
+  {
+    "title": "Другі страви",
+    "href": "https://www.atbmarket.com/catalog/489-drugi-stravi"
+  },
+  {
+    "title": "Піца",
+    "href": "https://www.atbmarket.com/catalog/pica"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/502-kulinariya"
+  },
+  {
+    "title": "Товари для дітей",
+    "href": "https://www.atbmarket.com/catalog/373-tovari-dlya-ditey"
+  },
+  {
+    "title": "Підгузки, пелюшки",
+    "href": "https://www.atbmarket.com/catalog/374-pidguzki-pelyushki"
+  },
+  {
+    "title": "Серветки вологі",
+    "href": "https://www.atbmarket.com/catalog/450-servetki-vologi"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/373-tovari-dlya-ditey"
+  },
+  {
+    "title": "Побутова хімія та непродовольчі товари",
+    "href": "https://www.atbmarket.com/catalog/308-pobutova-khimiya-ta-neprodovol-chi-tovari"
+  },
+  {
+    "title": "Засоби для миття посуду",
+    "href": "https://www.atbmarket.com/catalog/313-zasobi-dlya-mittya-posudu"
+  },
+  {
+    "title": "Засоби для чищення",
+    "href": "https://www.atbmarket.com/catalog/zasobi-dla-cisenna"
+  },
+  {
+    "title": "Засоби проти комах",
+    "href": "https://www.atbmarket.com/catalog/404-zasobi-proti-komakh"
+  },
+  {
+    "title": "Освіжувачі повітря",
+    "href": "https://www.atbmarket.com/catalog/309-osvizhuvachi-povitrya"
+  },
+  {
+    "title": "Пральні порошки та засоби для прання",
+    "href": "https://www.atbmarket.com/catalog/314-pral-ni-poroshki-ta-zasobi-dlya-prannya"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/308-pobutova-khimiya-ta-neprodovol-chi-tovari"
+  },
+  {
+    "title": "Гігієна і косметика",
+    "href": "https://www.atbmarket.com/catalog/290-gigiena-i-kosmetika"
+  },
+  {
+    "title": "Ватні палички/диски",
+    "href": "https://www.atbmarket.com/catalog/473-vatni-palichki-diski"
+  },
+  {
+    "title": "Гелі для душу",
+    "href": "https://www.atbmarket.com/catalog/geli-dla-dusu"
+  },
+  {
+    "title": "Гігієна ротової порожнини",
+    "href": "https://www.atbmarket.com/catalog/gigiena-rotovoi-poroznini"
+  },
+  {
+    "title": "Гігієнічні прокладки/тампони",
+    "href": "https://www.atbmarket.com/catalog/311-gigienichni-prokladki-tamponi"
+  },
+  {
+    "title": "Дезодоранти",
+    "href": "https://www.atbmarket.com/catalog/335-dezodoranti"
+  },
+  {
+    "title": "Догляд за волоссям",
+    "href": "https://www.atbmarket.com/catalog/doglad-za-volossam"
+  },
+  {
+    "title": "Догляд за тілом",
+    "href": "https://www.atbmarket.com/catalog/387-doglyad-za-tilom"
+  },
+  {
+    "title": "Засоби для гоління",
+    "href": "https://www.atbmarket.com/catalog/302-zasobi-dlya-golinnya"
+  },
+  {
+    "title": "Мило",
+    "href": "https://www.atbmarket.com/catalog/milo"
+  },
+  {
+    "title": "Підгузки для дорослих",
+    "href": "https://www.atbmarket.com/catalog/372-pidguzki-dlya-doroslikh"
+  },
+  {
+    "title": "Презервативи",
+    "href": "https://www.atbmarket.com/catalog/376-prezervativi"
+  },
+  {
+    "title": "Серветки, рушники",
+    "href": "https://www.atbmarket.com/catalog/423-servetki-rushniki"
+  },
+  {
+    "title": "Сонцезахисна серія",
+    "href": "https://www.atbmarket.com/catalog/454-sontsezakhisna-seriya"
+  },
+  {
+    "title": "Туалетний папір",
+    "href": "https://www.atbmarket.com/catalog/291-tualetniy-papir"
+  },
+  {
+    "title": "Шампуні",
+    "href": "https://www.atbmarket.com/catalog/345-shampuni"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/290-gigiena-i-kosmetika"
+  },
+  {
+    "title": "Товари для дому",
+    "href": "https://www.atbmarket.com/catalog/358-tovari-dlya-domu"
+  },
+  {
+    "title": "Батарейки",
+    "href": "https://www.atbmarket.com/catalog/383-batareyki"
+  },
+  {
+    "title": "Все для Кемпінгу",
+    "href": "https://www.atbmarket.com/catalog/465-vse-dlya-kempingu"
+  },
+  {
+    "title": "Електролампи",
+    "href": "https://www.atbmarket.com/catalog/359-yelektrolampi"
+  },
+  {
+    "title": "Засоби по догляду за взуттям",
+    "href": "https://www.atbmarket.com/catalog/370-zasobi-po-doglyadu-za-vzuttyam"
+  },
+  {
+    "title": "Канцтовари",
+    "href": "https://www.atbmarket.com/catalog/474-kantstovari"
+  },
+  {
+    "title": "Колготи, гольфи, шкарпетки",
+    "href": "https://www.atbmarket.com/catalog/458-kolgoti-gol-fi-shkarpetki"
+  },
+  {
+    "title": "Медикаменти",
+    "href": "https://www.atbmarket.com/catalog/384-medikamenti"
+  },
+  {
+    "title": "Мобільний зв'язок",
+    "href": "https://www.atbmarket.com/catalog/478-mobil-niy-zv-yazok"
+  },
+  {
+    "title": "Одноразовий посуд",
+    "href": "https://www.atbmarket.com/catalog/369-odnorazoviy-posud"
+  },
+  {
+    "title": "Пакети для покупок",
+    "href": "https://www.atbmarket.com/catalog/375-paketi-dlya-pokupok"
+  },
+  {
+    "title": "Пакети для сміття",
+    "href": "https://www.atbmarket.com/catalog/455-paketi-dlya-smittya"
+  },
+  {
+    "title": "Подарункові набори",
+    "href": "https://www.atbmarket.com/catalog/476-podarunkovi-nabori"
+  },
+  {
+    "title": "Сірники, запальнички",
+    "href": "https://www.atbmarket.com/catalog/363-sirniki-zapal-nichki"
+  },
+  {
+    "title": "Товари для випічки і упаковки їжі",
+    "href": "https://www.atbmarket.com/catalog/420-tovari-dlya-vipichki-i-upakovki-izhi"
+  },
+  {
+    "title": "Товари для кухні",
+    "href": "https://www.atbmarket.com/catalog/394-tovari-dlya-kukhni"
+  },
+  {
+    "title": "Товари для прибирання",
+    "href": "https://www.atbmarket.com/catalog/392-tovari-dlya-pribirannya"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/358-tovari-dlya-domu"
+  },
+  {
+    "title": "Товари для тварин",
+    "href": "https://www.atbmarket.com/catalog/436-tovari-dlya-tvarin"
+  },
+  {
+    "title": "Корм",
+    "href": "https://www.atbmarket.com/catalog/437-korm"
+  },
+  {
+    "title": "Наповнювач",
+    "href": "https://www.atbmarket.com/catalog/449-napovnyuvach"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/436-tovari-dlya-tvarin"
+  },
+  {
+    "title": "Тютюнові вироби",
+    "href": "https://www.atbmarket.com/catalog/479-tyutyunovi-virobi"
+  },
+  {
+    "title": "Сигарети",
+    "href": "https://www.atbmarket.com/catalog/sigareti"
+  },
+  {
+    "title": "Стіки та електронні сигарети",
+    "href": "https://www.atbmarket.com/catalog/stiki-ta-elektronni-sigareti"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/479-tyutyunovi-virobi"
+  },
+  {
+    "title": "Сертифікати та платіжні картки",
+    "href": "https://www.atbmarket.com/catalog/sertifikati-ta-platizni-kartki"
+  },
+  {
+    "title": "Благодійна ініціатива",
+    "href": "https://www.atbmarket.com/catalog/blagodijna-iniciativa"
+  },
+  {
+    "title": "Карта АТБ",
+    "href": "https://www.atbmarket.com/catalog/karta-atb"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/sertifikati-ta-platizni-kartki"
+  },
+  {
+    "title": "Канцелярські товари",
+    "href": "https://www.atbmarket.com/catalog/389-kantselyars-ki-tovari"
+  },
+  {
+    "title": "Допоміжне приладдя",
+    "href": "https://www.atbmarket.com/catalog/475-dopomizhne-priladdya"
+  },
+  {
+    "title": "Зошити, альбоми, блокноти",
+    "href": "https://www.atbmarket.com/catalog/445-zoshiti-al-bomi-bloknoti"
+  },
+  {
+    "title": "Канцелярські набори",
+    "href": "https://www.atbmarket.com/catalog/477-kantselyars-ki-nabori"
+  },
+  {
+    "title": "Папір і картон",
+    "href": "https://www.atbmarket.com/catalog/484-papir-i-karton"
+  },
+  {
+    "title": "Папки, файли, обкладинки",
+    "href": "https://www.atbmarket.com/catalog/407-papki-fayli-obkladinki"
+  },
+  {
+    "title": "Ручки, олівці, фломастери",
+    "href": "https://www.atbmarket.com/catalog/483-ruchki-olivtsi-flomasteri"
+  },
+  {
+    "title": "Сумки і рюкзаки",
+    "href": "https://www.atbmarket.com/catalog/501-sumki-i-ryukzaki"
+  },
+  {
+    "title": "Фарби, пластилін, клей",
+    "href": "https://www.atbmarket.com/catalog/453-farbi-plastilin-kley"
+  },
+  {
+    "title": "Дивитись всі товари категорії",
+    "href": "https://www.atbmarket.com/catalog/389-kantselyars-ki-tovari"
+  }
+]
